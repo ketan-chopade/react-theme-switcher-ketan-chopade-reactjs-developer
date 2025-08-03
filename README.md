@@ -2,7 +2,7 @@
 
 👤 **Candidate:** Ketan Chopade  
 💼 **Role:** React JS Developer  
-📅 **Submission Date:** August 4, 2025
+📅 **Submission Date:** August 3, 2025
 
 ## 🚀 Features
 
